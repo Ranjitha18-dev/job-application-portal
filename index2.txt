@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Job Application Portal</h1>
+
+    <div class="job-details">
+        <h2>Software Developer</h2>
+
+        <p><strong>Company:</strong> Demo Technologies Pvt Ltd</p>
+
+        <p><strong>Location:</strong> Hyderabad</p>
+
+        <p><strong>Experience:</strong> 0-2 Years</p>
+
+        <p><strong>Skills:</strong> Java, SQL, HTML, CSS</p>
+
+        <p>
+            We are looking for a Software Developer who is passionate about coding and eager to learn modern technologies.
+        </p>
+    </div>
+
+    <h2>Apply Now</h2>
+
+    <form id="jobForm">
+
+        <input type="text" id="fullName" placeholder="Full Name" required>
+
+        <input type="email" id="email" placeholder="Email Address" required>
+
+        <input type="text" id="phoneNumber" placeholder="Phone Number" required>
+
+        <input type="text" id="qualification" placeholder="Qualification" required>
+
+        <input type="number" id="experience" placeholder="Years of Experience" required>
+
+        <input type="text" id="skills" placeholder="Skills" required>
+
+        <textarea id="coverLetter" placeholder="Cover Letter" rows="5" required></textarea>
+
+        <button type="submit">Apply Now</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
